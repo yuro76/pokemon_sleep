@@ -50,6 +50,8 @@
      "Ditto",
      "Eevee",
      "Slowking",
+     "Cottonee",
+     "Whimsicott",
      "Cutiefly",
      "Ribombee",
      "Comfey",
@@ -75,14 +77,18 @@
      "Wooper",
      "Quagsire",
      "Suicune",
+     "Piplup",
+     "Prinplup",
+     "Empoleon",
      "Bonsly",
      "Mime Jr.",
      "Rufflet",
+     "Hawlucha",
      "Cramorant"
     ]
    },
    "source": "https://raw.githubusercontent.com/YoheiOhto/sleepbox-compass/main/data/seed_encounters.json (出典: https://www.serebii.net/pokemonsleep/locations/)",
-   "updated": "2026-08-26"
+   "updated": "2026-11-17"
   },
   {
    "index": 2,
@@ -106,6 +112,8 @@
      "Houndoom",
      "Tyranitar",
      "Sableye",
+     "Turtwig",
+     "Grotle",
      "Noibat",
      "Noivern",
      "Skeledirge",
@@ -129,6 +137,7 @@
      "Quilava",
      "Typhlosion",
      "Entei",
+     "Chimchar",
      "Fuecoco",
      "Crocalor"
     ],
@@ -151,13 +160,16 @@
      "Trapinch",
      "Vibrava",
      "Flygon",
+     "Torterra",
+     "Monferno",
+     "Infernape",
      "Riolu",
      "Tyrunt",
      "Tyrantrum"
     ]
    },
    "source": "https://raw.githubusercontent.com/YoheiOhto/sleepbox-compass/main/data/seed_encounters.json (出典: https://www.serebii.net/pokemonsleep/locations/)",
-   "updated": "2026-08-26"
+   "updated": "2026-11-17"
   },
   {
    "index": 3,
@@ -174,6 +186,7 @@
      "Mankey",
      "Primeape",
      "Murkrow",
+     "Misdreavus",
      "Sneasel",
      "Delibird",
      "Vigoroth",
@@ -181,6 +194,7 @@
      "Swalot",
      "Altaria",
      "Absol",
+     "Mismagius",
      "Honchkrow",
      "Spiritomb",
      "Weavile"
@@ -211,6 +225,9 @@
      "Spheal",
      "Sealeo",
      "Walrein",
+     "Piplup",
+     "Prinplup",
+     "Empoleon",
      "Happiny",
      "Riolu",
      "Lucario",
@@ -223,7 +240,7 @@
     ]
    },
    "source": "https://raw.githubusercontent.com/YoheiOhto/sleepbox-compass/main/data/seed_encounters.json (出典: https://www.serebii.net/pokemonsleep/locations/)",
-   "updated": "2026-08-26"
+   "updated": "2026-11-17"
   },
   {
    "index": 4,
@@ -254,7 +271,11 @@
      "Sceptile",
      "Latias",
      "Latios",
+     "Turtwig",
+     "Grotle",
      "Leafeon",
+     "Foongus",
+     "Amoonguss",
      "Drampa",
      "Sprigatito",
      "Floragato",
@@ -288,7 +309,9 @@
      "Combusken",
      "Blaziken",
      "Wynaut",
+     "Torterra",
      "Gallade",
+     "Hawlucha",
      "Stufful",
      "Bewear",
      "Quaxly",
@@ -297,7 +320,7 @@
     ]
    },
    "source": "https://raw.githubusercontent.com/YoheiOhto/sleepbox-compass/main/data/seed_encounters.json (出典: https://www.serebii.net/pokemonsleep/locations/)",
-   "updated": "2026-08-26"
+   "updated": "2026-11-17"
   },
   {
    "index": 5,
@@ -318,10 +341,12 @@
      "Haunter",
      "Gengar",
      "Murkrow",
+     "Misdreavus",
      "Shuppet",
      "Banette",
      "Drifloon",
      "Drifblim",
+     "Mismagius",
      "Honchkrow",
      "Pumpkaboo (Small)",
      "Pumpkaboo (Medium)",
@@ -374,7 +399,7 @@
     ]
    },
    "source": "https://raw.githubusercontent.com/YoheiOhto/sleepbox-compass/main/data/seed_encounters.json (出典: https://www.serebii.net/pokemonsleep/locations/)",
-   "updated": "2026-08-26"
+   "updated": "2026-11-17"
   },
   {
    "index": 6,
@@ -400,6 +425,8 @@
      "Spiritomb",
      "Dwebble",
      "Crustle",
+     "Foongus",
+     "Amoonguss",
      "Noibat",
      "Noivern",
      "Drampa",
@@ -419,7 +446,10 @@
      "Blissey",
      "Entei",
      "Plusle",
-     "Minun"
+     "Minun",
+     "Chimchar",
+     "Cottonee",
+     "Whimsicott"
     ],
     "ぐっすり": [
      "Sandshrew",
@@ -430,6 +460,8 @@
      "Trapinch",
      "Vibrava",
      "Flygon",
+     "Monferno",
+     "Infernape",
      "Happiny",
      "Rufflet",
      "Braviary",
@@ -440,7 +472,7 @@
     ]
    },
    "source": "https://raw.githubusercontent.com/YoheiOhto/sleepbox-compass/main/data/seed_encounters.json (出典: https://www.serebii.net/pokemonsleep/locations/)",
-   "updated": "2026-08-26"
+   "updated": "2026-11-17"
   },
   {
    "index": 7,
