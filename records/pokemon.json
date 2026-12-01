@@ -1633,5 +1633,39 @@
       "ingredient_total_per_day": 32.55,
       "skill_per_day": 1.16
     }
+  },
+  {
+    "id": 50,
+    "status": "厳選完了",
+    "saved_at": "2026-12-01 07:31",
+    "name": "ナエトル",
+    "name_en": "Turtwig",
+    "level": 14,
+    "nature": "ようき",
+    "subskills": [
+      "おてつだいボーナス",
+      "スキル確率アップS",
+      "食材確率アップS",
+      "最大所持数アップS",
+      "おてつだいスピードS"
+    ],
+    "ingredients": [
+      "あじわいキノコ",
+      "ほっこりポテト",
+      "あじわいキノコ"
+    ],
+    "skill_level": 1,
+    "rp": 517,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "nickname": "",
+    "memo": "2026-12-01 ラピスラズリ湖畔で出会った",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 5087.17,
+      "ingredient_total_per_day": 10.78,
+      "skill_per_day": 1.55
+    }
   }
 ]
