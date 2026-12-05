@@ -1667,5 +1667,39 @@
       "ingredient_total_per_day": 10.78,
       "skill_per_day": 1.55
     }
+  },
+  {
+    "id": 51,
+    "status": "キープ",
+    "saved_at": "2026-12-05 12:19",
+    "name": "ネイティ",
+    "name_en": "Natu",
+    "level": 15,
+    "nature": "ようき",
+    "subskills": [
+      "おてつだいボーナス",
+      "食材確率アップS",
+      "きのみの数S",
+      "スキル確率アップS",
+      "げんき回復ボーナス"
+    ],
+    "ingredients": [
+      "とくせんエッグ",
+      "とくせんエッグ",
+      "リラックスカカオ"
+    ],
+    "skill_level": 1,
+    "rp": 504,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "nickname": "",
+    "memo": "2026-12-05 ラピスラズリ湖畔で入手",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 10937.93,
+      "ingredient_total_per_day": 8.07,
+      "skill_per_day": 0.44
+    }
   }
 ]
