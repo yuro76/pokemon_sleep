@@ -1701,5 +1701,39 @@
       "ingredient_total_per_day": 8.07,
       "skill_per_day": 0.44
     }
+  },
+  {
+    "id": 52,
+    "status": "厳選完了",
+    "saved_at": "2026-12-12 09:42",
+    "name": "パモ",
+    "name_en": "Pawmi",
+    "level": 15,
+    "nature": "なまいき",
+    "subskills": [
+      "スキルレベルアップM",
+      "おてつだいボーナス",
+      "スキル確率アップM",
+      "睡眠EXPボーナス",
+      "きのみの数S"
+    ],
+    "ingredients": [
+      "リラックスカカオ",
+      "リラックスカカオ",
+      "モーモーミルク"
+    ],
+    "skill_level": 3,
+    "rp": 591,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "nickname": "",
+    "memo": "2026-12-12 ゴールド旧発電所で出会った。昼担当向き(きのみの数Sで夜は所持数が満杯になりやすい)",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 7467.64,
+      "ingredient_total_per_day": 6.47,
+      "skill_per_day": 1.2
+    }
   }
 ]
