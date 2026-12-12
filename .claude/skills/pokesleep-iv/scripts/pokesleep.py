@@ -618,8 +618,10 @@ def final_form(ind):
     p = POKEMON_BY_EN[ind["name_en"]]
     if p["evolutionLeft"] == 0 or p["ancestor"] is None:
         return ind
-    finals = [q for q in DATA["pokemon"] if q["ancestor"] == p["ancestor"] and q["evolutionLeft"] == 0
-              and q.get("form") == p.get("form")]
+    line = [q for q in DATA["pokemon"] if q["ancestor"] == p["ancestor"] and q["evolutionLeft"] == 0]
+    finals = [q for q in line if q.get("form") == p.get("form")]
+    if not finals and p.get("form") is None:
+        finals = line  # 進化で初めてフォルムが分かれる (エレズン→ストリンダー (ハイ)/(ロー))
     if ind.get("evolve_to"):  # 進化先が複数あるときに指定された進化先
         want = find_pokemon(ind["evolve_to"])["name_en"]
         finals = [q for q in finals if q["name_en"] == want]
