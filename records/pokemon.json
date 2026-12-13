@@ -1735,5 +1735,39 @@
       "ingredient_total_per_day": 6.47,
       "skill_per_day": 1.2
     }
+  },
+  {
+    "id": 53,
+    "status": "厳選完了",
+    "saved_at": "2026-12-13 03:07",
+    "name": "ミニリュウ",
+    "name_en": "Dratini",
+    "level": 16,
+    "nature": "ようき",
+    "subskills": [
+      "おてつだいボーナス",
+      "おてつだいスピードM",
+      "スキルレベルアップM",
+      "ゆめのかけらボーナス",
+      "スキル確率アップM"
+    ],
+    "ingredients": [
+      "げきからハーブ",
+      "ワカクサコーン",
+      "ワカクサコーン"
+    ],
+    "skill_level": 1,
+    "rp": 477,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "nickname": "",
+    "memo": "2026-12-06 ラピスラズリ湖畔で出会った。コーン要員(ABB)。ミント使用予定(使ったら mint: true に更新)",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 5108.35,
+      "ingredient_total_per_day": 18.77,
+      "skill_per_day": 0.61
+    }
   }
 ]
