@@ -1,6 +1,6 @@
 {
  "source": "https://github.com/nitoyon/pokesleep-tool (MIT License)",
- "updated": "2026-11-21",
+ "updated": "2026-12-13",
  "berry_base_strength": {
   "normal": 28,
   "fire": 27,
@@ -2417,6 +2417,60 @@
    ]
   },
   {
+   "name_en": "Growlithe (Hisui)",
+   "name_ja": "ガーディ (ヒスイ)",
+   "type": "rock",
+   "berry": "オボンのみ",
+   "specialty": "Skills",
+   "specialty_ja": "スキル",
+   "skill": "Skillful Help S",
+   "skill_ja": "おてつだいカバーS",
+   "frequency": 4400,
+   "ingRate": 14.1,
+   "skillRate": 4.9,
+   "carryLimit": 9,
+   "fp": 5,
+   "ancestor": 58,
+   "evolutionCount": 0,
+   "evolutionLeft": 1,
+   "form": "Hisui",
+   "arrival": "2026-12-07",
+   "sleep_type": "すやすや",
+   "mythical": false,
+   "ingredients": [
+    [
+     {
+      "name": "herb",
+      "count": 1
+     }
+    ],
+    [
+     {
+      "name": "herb",
+      "count": 2
+     },
+     {
+      "name": "mushroom",
+      "count": 2
+     }
+    ],
+    [
+     {
+      "name": "herb",
+      "count": 4
+     },
+     {
+      "name": "mushroom",
+      "count": 3
+     },
+     {
+      "name": "ginger",
+      "count": 4
+     }
+    ]
+   ]
+  },
+  {
    "name_en": "Arcanine",
    "name_ja": "ウインディ",
    "type": "fire",
@@ -2466,6 +2520,60 @@
      {
       "name": "milk",
       "count": 5
+     }
+    ]
+   ]
+  },
+  {
+   "name_en": "Arcanine (Hisui)",
+   "name_ja": "ウインディ (ヒスイ)",
+   "type": "rock",
+   "berry": "オボンのみ",
+   "specialty": "Skills",
+   "specialty_ja": "スキル",
+   "skill": "Skillful Help S",
+   "skill_ja": "おてつだいカバーS",
+   "frequency": 2600,
+   "ingRate": 13.9,
+   "skillRate": 5.1,
+   "carryLimit": 17,
+   "fp": 20,
+   "ancestor": 58,
+   "evolutionCount": 1,
+   "evolutionLeft": 0,
+   "form": "Hisui",
+   "arrival": "2026-12-07",
+   "sleep_type": "すやすや",
+   "mythical": false,
+   "ingredients": [
+    [
+     {
+      "name": "herb",
+      "count": 1
+     }
+    ],
+    [
+     {
+      "name": "herb",
+      "count": 2
+     },
+     {
+      "name": "mushroom",
+      "count": 2
+     }
+    ],
+    [
+     {
+      "name": "herb",
+      "count": 4
+     },
+     {
+      "name": "mushroom",
+      "count": 3
+     },
+     {
+      "name": "ginger",
+      "count": 4
      }
     ]
    ]
@@ -10163,6 +10271,60 @@
    ]
   },
   {
+   "name_en": "Riolu (Holiday)",
+   "name_ja": "リオル (ホリデー)",
+   "type": "fighting",
+   "berry": "クラボのみ",
+   "specialty": "unknown",
+   "specialty_ja": "不明",
+   "skill": "unknown",
+   "skill_ja": "(不明)",
+   "frequency": 0,
+   "ingRate": 0,
+   "skillRate": 0,
+   "carryLimit": 0,
+   "fp": 5,
+   "ancestor": null,
+   "evolutionCount": -1,
+   "evolutionLeft": 0,
+   "form": "Holiday",
+   "arrival": "2026-12-21",
+   "sleep_type": "ぐっすり",
+   "mythical": false,
+   "ingredients": [
+    [
+     {
+      "name": "oil",
+      "count": 1
+     }
+    ],
+    [
+     {
+      "name": "oil",
+      "count": 2
+     },
+     {
+      "name": "potato",
+      "count": 2
+     }
+    ],
+    [
+     {
+      "name": "oil",
+      "count": 4
+     },
+     {
+      "name": "potato",
+      "count": 4
+     },
+     {
+      "name": "egg",
+      "count": 4
+     }
+    ]
+   ]
+  },
+  {
    "name_en": "Lucario",
    "name_ja": "ルカリオ",
    "type": "fighting",
@@ -13082,6 +13244,60 @@
       "count": 2
      }
     ]
+   ]
+  },
+  {
+   "name_en": "Snom",
+   "name_ja": "ユキハミ",
+   "type": "ice",
+   "berry": "チーゴのみ",
+   "specialty": "unknown",
+   "specialty_ja": "不明",
+   "skill": "unknown",
+   "skill_ja": "(不明)",
+   "frequency": 0,
+   "ingRate": 0,
+   "skillRate": 0,
+   "carryLimit": 0,
+   "fp": 5,
+   "ancestor": 872,
+   "evolutionCount": 0,
+   "evolutionLeft": 1,
+   "form": null,
+   "arrival": "2026-12-21",
+   "sleep_type": "うとうと",
+   "mythical": false,
+   "ingredients": [
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "name_en": "Frosmoth",
+   "name_ja": "モスノウ",
+   "type": "ice",
+   "berry": "チーゴのみ",
+   "specialty": "unknown",
+   "specialty_ja": "不明",
+   "skill": "unknown",
+   "skill_ja": "(不明)",
+   "frequency": 0,
+   "ingRate": 0,
+   "skillRate": 0,
+   "carryLimit": 0,
+   "fp": 20,
+   "ancestor": 872,
+   "evolutionCount": 1,
+   "evolutionLeft": 0,
+   "form": null,
+   "arrival": "2026-12-21",
+   "sleep_type": "うとうと",
+   "mythical": false,
+   "ingredients": [
+    [],
+    [],
+    []
    ]
   },
   {
