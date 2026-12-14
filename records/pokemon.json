@@ -1769,5 +1769,39 @@
       "ingredient_total_per_day": 18.77,
       "skill_per_day": 0.61
     }
+  },
+  {
+    "id": 54,
+    "status": "厳選完了",
+    "saved_at": "2026-12-14 09:29",
+    "name": "ナックラー",
+    "name_en": "Trapinch",
+    "level": 15,
+    "nature": "ゆうかん",
+    "subskills": [
+      "おてつだいボーナス",
+      "最大所持数アップS",
+      "スキルレベルアップM",
+      "食材確率アップS",
+      "おてつだいスピードM"
+    ],
+    "ingredients": [
+      "つやつやアボカド",
+      "げきからハーブ",
+      "げきからハーブ"
+    ],
+    "skill_level": 1,
+    "rp": 512,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "nickname": "",
+    "memo": "2026-12-14 トープ洞窟で出会った。トープ洞窟のきのみ一致ハーブ要員",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 4564.71,
+      "ingredient_total_per_day": 32.43,
+      "skill_per_day": 0.83
+    }
   }
 ]
