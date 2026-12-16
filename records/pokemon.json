@@ -1803,5 +1803,39 @@
       "ingredient_total_per_day": 32.43,
       "skill_per_day": 0.83
     }
+  },
+  {
+    "id": 55,
+    "status": "キープ",
+    "saved_at": "2026-12-16 22:47",
+    "name": "ヨーギラス",
+    "name_en": "Larvitar",
+    "level": 16,
+    "nature": "おっとり",
+    "subskills": [
+      "きのみの数S",
+      "げんき回復ボーナス",
+      "最大所持数アップL",
+      "食材確率アップS",
+      "スキル確率アップS"
+    ],
+    "ingredients": [
+      "あったかジンジャー",
+      "あったかジンジャー",
+      "あったかジンジャー"
+    ],
+    "skill_level": 1,
+    "rp": 527,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "nickname": "",
+    "memo": "ジンジャー担当候補(AAA)。より良いジンジャー個体が出なければ厳選完了にする",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 5529.96,
+      "ingredient_total_per_day": 38.41,
+      "skill_per_day": 1.13
+    }
   }
 ]
