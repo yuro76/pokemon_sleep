@@ -1837,5 +1837,39 @@
       "ingredient_total_per_day": 38.41,
       "skill_per_day": 1.13
     }
+  },
+  {
+    "id": 56,
+    "status": "厳選完了",
+    "saved_at": "2026-12-17 22:41",
+    "name": "ミズゴロウ",
+    "name_en": "Mudkip",
+    "level": 16,
+    "nature": "わんぱく",
+    "subskills": [
+      "おてつだいボーナス",
+      "最大所持数アップS",
+      "最大所持数アップL",
+      "きのみの数S",
+      "スキル確率アップS"
+    ],
+    "ingredients": [
+      "ワカクサコーン",
+      "ワカクサコーン",
+      "あじわいキノコ"
+    ],
+    "skill_level": 1,
+    "rp": 626,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "nickname": "",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 12721.36,
+      "ingredient_total_per_day": 7.06,
+      "skill_per_day": 0.72
+    }
   }
 ]
