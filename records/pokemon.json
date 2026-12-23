@@ -1871,5 +1871,39 @@
       "ingredient_total_per_day": 7.06,
       "skill_per_day": 0.72
     }
+  },
+  {
+    "id": 57,
+    "status": "厳選完了",
+    "saved_at": "2026-12-23 12:53",
+    "name": "ヒトカゲ",
+    "name_en": "Charmander",
+    "level": 14,
+    "nature": "すなお",
+    "subskills": [
+      "おてつだいボーナス",
+      "スキル確率アップS",
+      "スキルレベルアップM",
+      "食材確率アップS",
+      "おてつだいスピードS"
+    ],
+    "ingredients": [
+      "マメミート",
+      "あったかジンジャー",
+      "あったかジンジャー"
+    ],
+    "skill_level": 1,
+    "rp": 552,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "nickname": "キープ",
+    "memo": "2026-11-08 トープ洞窟で出会った。トープ洞窟のきのみ一致ジンジャー要員(ABB)",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 5261.66,
+      "ingredient_total_per_day": 35.5,
+      "skill_per_day": 0.46
+    }
   }
 ]
