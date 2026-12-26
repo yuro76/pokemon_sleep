@@ -383,7 +383,10 @@
       "berry_energy_per_day": 6289.5,
       "ingredient_total_per_day": 11.21,
       "skill_per_day": 3.13
-    }
+    },
+    "evolve_to": null,
+    "role": "食材",
+    "updated_at": "2026-12-26 00:30"
   },
   {
     "id": 13,
