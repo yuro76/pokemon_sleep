@@ -655,18 +655,17 @@ SCORE_PASS = {"Berries": 3, "Ingredients": 6, "Skills": 6}
 SCORE_OVERFLOW = 0.7  # 所持数アップなしで、夜に満杯になる確率がこれ以上なら「あふれる」
 # メインスキルが強いので、きのみ・食材の採点でもスキル確率アップS/Mを +1 するポケモン (最終進化)
 STRONG_SKILL = {"ボーマンダ", "ラグラージ", "エンペルト", "キュウコン (アローラ)", "ミカルゲ", "ハピナス"}
-# 合格点を検討中のポケモン (点数だけ出して合否は出さない)。オールタイプ(幻)も同じ扱い
-SCORE_UNDECIDED = {"ミュウツー", "ライコウ", "エンテイ", "スイクン", "ラティアス", "ラティオス", "クレセリア"}
+# 伝説: 同じ基準で合否を出すが、数を捕まえにくいので厳選完了にするかはユーザーが個別に決める
+LEGENDARY = {"ミュウツー", "ライコウ", "エンテイ", "スイクン", "ラティアス", "ラティオス", "クレセリア"}
 
 
 def gacha_score(ind):
-    """厳選点。{role, points, pass_line, ok, items} を返す。合否を決めていないポケモンは ok=None。
-    配点表のないオールタイプ(幻)は、role の指定がなければ None"""
+    """厳選点。{role, points, pass_line, ok, items, ...} を返す。オールタイプ(幻)は判定しないので None"""
     fin = final_form(ind)
     p = POKEMON_BY_EN[fin["name_en"]]
-    role = ROLE_SPECIALTY.get(ind.get("role") or "", p["specialty"])
-    if role not in SCORE_PASS:
+    if p["specialty"] not in SCORE_PASS:
         return None
+    role = ROLE_SPECIALTY.get(ind.get("role") or "", p["specialty"])
     subs = [SUBSKILL_JA2EN[s] for s in ind["subskills"]]
     bfs = "Berry Finding S" in subs
     items = []
@@ -699,10 +698,9 @@ def gacha_score(ind):
         add("最大所持数アップ(あふれる)", int(_full_prob(bare) >= SCORE_OVERFLOW))
 
     points = sum(v for _, v in items)
-    undecided = p["specialty"] == "All" or p["name_ja"] in SCORE_UNDECIDED
-    ok = None if undecided else points >= SCORE_PASS[role] and (bfs or role != "Berries")
+    ok = points >= SCORE_PASS[role] and (bfs or role != "Berries")
     return {"role": role, "points": points, "pass_line": SCORE_PASS[role], "ok": ok, "items": items,
-            "missing_bfs": role == "Berries" and not bfs}
+            "missing_bfs": role == "Berries" and not bfs, "legendary": p["name_ja"] in LEGENDARY}
 
 
 def _full_prob(ind):
@@ -715,21 +713,18 @@ def _full_prob(ind):
 
 
 def score_verdict(sc):
-    if sc["ok"] is None:
-        return "合格点は検討中"
     if sc["missing_bfs"]:
         return "不合格 (きのみの数S なし)"
-    return "合格 ✅" if sc["ok"] else "不合格"
+    return ("合格 ✅" if sc["ok"] else "不合格") + (" (伝説: 個別検討)" if sc["legendary"] else "")
 
 
 def score_text(ind):
     sc = gacha_score(ind)
     if sc is None:
-        return "### 厳選点\n\n配点が決まっていないタイプ(オールタイプ)なので採点なし"
+        return "### 厳選点\n\nオールタイプ(幻)は判定なし"
     role = next(k for k, v in ROLE_SPECIALTY.items() if v == sc["role"])
-    line = "" if sc["ok"] is None else f" / 合格点 {sc['pass_line']}点"
     detail = " , ".join(f"{k} {v:+d}" for k, v in sc["items"]) or "加点なし"
-    return (f"### 厳選点({role}の配点): {sc['points']}点{line} → {score_verdict(sc)}\n\n- {detail}"
+    return (f"### 厳選点({role}の配点): {sc['points']}点 / 合格点 {sc['pass_line']}点 → {score_verdict(sc)}\n\n- {detail}"
             + ("\n- 食材の並びは点数に入っていないので、欲しい並びかどうかは別に確認する"
                if sc["role"] == "Ingredients" else ""))
 
@@ -1066,11 +1061,10 @@ def cmd_score(args):
     for r in load_records():
         sc = gacha_score(r)
         if sc is None:
-            print(f"| {r['id']} | {r['name']} | {r['status']} | - | - | - | 採点なし |")
+            print(f"| {r['id']} | {r['name']} | {r['status']} | - | - | - | 判定なし |")
             continue
         role = next(k for k, v in ROLE_SPECIALTY.items() if v == sc["role"])
-        line = "-" if sc["ok"] is None else sc["pass_line"]
-        print(f"| {r['id']} | {r['name']} | {r['status']} | {role} | {sc['points']} | {line} | {score_verdict(sc)} |")
+        print(f"| {r['id']} | {r['name']} | {r['status']} | {role} | {sc['points']} | {sc['pass_line']} | {score_verdict(sc)} |")
 
 
 def cmd_sync(args):
