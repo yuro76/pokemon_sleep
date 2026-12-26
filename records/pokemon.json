@@ -687,7 +687,7 @@
   },
   {
     "id": 22,
-    "status": "キープ",
+    "status": "厳選完了",
     "saved_at": "2026-09-26 23:20",
     "name": "キルリア",
     "name_en": "Kirlia",
@@ -717,7 +717,9 @@
       "berry_energy_per_day": 4823.02,
       "ingredient_total_per_day": 6.01,
       "skill_per_day": 2.01
-    }
+    },
+    "role": "",
+    "updated_at": "2026-12-26 09:43"
   },
   {
     "id": 23,
