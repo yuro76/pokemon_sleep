@@ -9,6 +9,7 @@
   update  <ID> <入力JSON>   記録の一部を上書き (レベルアップ・進化など)
   delete  <ID>              記録を削除
   require [名前 サブスキル...] 必須サブスキルの設定 (--clear で解除。引数なしで一覧)
+  score                     記録済み個体の厳選点の一覧 (合格点に届くか)
   sync                      記録を全ブランチのうち最新のものにそろえる
 
 lookup 以外のサブコマンドは、実行前に sync と同じ処理で記録を最新にする (records_sync.py。PS_NO_SYNC=1 で無効)。
@@ -26,6 +27,7 @@ lookup 以外のサブコマンドは、実行前に sync と同じ処理で記�
   "evolve_to": "",                # 任意: 進化先が複数あるとき (キルリア→エルレイド等) の進化先
   "mint": false,                  # 任意: ミントでせいかく補正を消している (せいかく欄に葉マーク・「特徴なし」表示)
   "evolution_count": 1,           # 任意: 実際に進化させた回数 (最大所持数+5/回)。省略時は進化段階ぶん
+  "role": "",                     # 任意: とくいと違う役割で使うとき (きのみ/食材/スキル)。厳選点をその配点で採点する
   "nickname": "", "memo": ""      # 任意
 }
 """
@@ -152,6 +154,9 @@ def ing_ja(en):
 
 # ---------------------------------------------------------------- 個体の正規化
 
+ROLE_SPECIALTY = {"きのみ": "Berries", "食材": "Ingredients", "スキル": "Skills"}
+
+
 def parse_individual(raw):
     if "name" not in raw or "level" not in raw:
         fail("name と level は必須です")
@@ -182,6 +187,10 @@ def parse_individual(raw):
     if not resolved_ings:
         resolved_ings = [p["ingredients"][0][0]["name"]]
 
+    role = raw.get("role") or ""
+    if role and role not in ROLE_SPECIALTY:
+        fail(f"role は {' / '.join(ROLE_SPECIALTY)} のどれかです")
+
     return {
         "name": p["name_ja"],
         "name_en": p["name_en"],
@@ -195,6 +204,7 @@ def parse_individual(raw):
         "mint": bool(raw.get("mint", False)),
         "evolve_to": raw.get("evolve_to", ""),
         "evolution_count": raw.get("evolution_count"),
+        "role": role,
         "nickname": raw.get("nickname", ""),
         "memo": raw.get("memo", ""),
     }
@@ -639,6 +649,91 @@ def final_form(ind):
             "evolution_count": evo}
 
 
+# ---------------------------------------------------------------- 厳選点 (厳選完了の目安)
+
+SCORE_PASS = {"Berries": 3, "Ingredients": 6, "Skills": 6}
+SCORE_OVERFLOW = 0.7  # 所持数アップなしで、夜に満杯になる確率がこれ以上なら「あふれる」
+# メインスキルが強いので、きのみ・食材の採点でもスキル確率アップS/Mを +1 するポケモン (最終進化)
+STRONG_SKILL = {"ボーマンダ", "ラグラージ", "エンペルト", "キュウコン (アローラ)", "ミカルゲ", "ハピナス"}
+# 合格点を検討中のポケモン (点数だけ出して合否は出さない)。オールタイプ(幻)も同じ扱い
+SCORE_UNDECIDED = {"ミュウツー", "ライコウ", "エンテイ", "スイクン", "ラティアス", "ラティオス", "クレセリア"}
+
+
+def gacha_score(ind):
+    """厳選点。{role, points, pass_line, ok, items} を返す。合否を決めていないポケモンは ok=None。
+    配点表のないオールタイプ(幻)は、role の指定がなければ None"""
+    fin = final_form(ind)
+    p = POKEMON_BY_EN[fin["name_en"]]
+    role = ROLE_SPECIALTY.get(ind.get("role") or "", p["specialty"])
+    if role not in SCORE_PASS:
+        return None
+    subs = [SUBSKILL_JA2EN[s] for s in ind["subskills"]]
+    bfs = "Berry Finding S" in subs
+    items = []
+
+    def add(label, pts):
+        if pts:
+            items.append((label, pts))
+
+    def count(prefix):
+        return sum(s.startswith(prefix) for s in subs)
+
+    add("おてつだいボーナス", 3 * ("Helping Bonus" in subs))
+    if role != "Berries":
+        add("きのみの数S", 2 * bfs)
+        prefix, label = (("Ingredient Finder", "食材確率アップ") if role == "Ingredients"
+                         else ("Skill Trigger", "スキル確率アップ"))
+        add(label, (0, 2, 3)[count(prefix)])
+    if role != "Skills" and p["name_ja"] in STRONG_SKILL:
+        add("スキル確率アップ(強スキル枠)", int(count("Skill Trigger") > 0))
+    add("おてつだいスピード", count("Helping Speed"))
+
+    up, down = ind_nature_effect(ind)
+    for key in ("speed", {"Ingredients": "ing", "Skills": "skill"}.get(role)):
+        if key:
+            add(f"せいかく {NATURE_EFFECT_JA[key]}{'▲' if up == key else '▼'}", (up == key) - (down == key))
+
+    if count("Inventory Up") and (role == "Ingredients" or (role == "Skills" and bfs)):
+        bare = {**fin, "subskills": [s for s in fin["subskills"]
+                                     if not SUBSKILL_JA2EN[s].startswith("Inventory Up")]}
+        add("最大所持数アップ(あふれる)", int(_full_prob(bare) >= SCORE_OVERFLOW))
+
+    points = sum(v for _, v in items)
+    undecided = p["specialty"] == "All" or p["name_ja"] in SCORE_UNDECIDED
+    ok = None if undecided else points >= SCORE_PASS[role] and (bfs or role != "Berries")
+    return {"role": role, "points": points, "pass_line": SCORE_PASS[role], "ok": ok, "items": items,
+            "missing_bfs": role == "Berries" and not bfs}
+
+
+def _full_prob(ind):
+    """EVAL_LEVEL での満杯確率。サブスキルを抜いた個体でも全部解放済みとして計算する"""
+    up, down = ind_nature_effect(ind)
+    subs = seeded([SUBSKILL_JA2EN[s] for s in ind["subskills"]])
+    return compute(ind["name_en"], EVAL_LEVEL, nature_factors(up, down), subskill_key(subs),
+                   tuple(ING_JA2EN[i] for i in ind["ingredients"]), ind.get("ribbon", 0) or 0,
+                   evolution_count(ind))["full_prob"]
+
+
+def score_verdict(sc):
+    if sc["ok"] is None:
+        return "合格点は検討中"
+    if sc["missing_bfs"]:
+        return "不合格 (きのみの数S なし)"
+    return "合格 ✅" if sc["ok"] else "不合格"
+
+
+def score_text(ind):
+    sc = gacha_score(ind)
+    if sc is None:
+        return "### 厳選点\n\n配点が決まっていないタイプ(オールタイプ)なので採点なし"
+    role = next(k for k, v in ROLE_SPECIALTY.items() if v == sc["role"])
+    line = "" if sc["ok"] is None else f" / 合格点 {sc['pass_line']}点"
+    detail = " , ".join(f"{k} {v:+d}" for k, v in sc["items"]) or "加点なし"
+    return (f"### 厳選点({role}の配点): {sc['points']}点{line} → {score_verdict(sc)}\n\n- {detail}"
+            + ("\n- 食材の並びは点数に入っていないので、欲しい並びかどうかは別に確認する"
+               if sc["role"] == "Ingredients" else ""))
+
+
 # ---------------------------------------------------------------- 表示
 
 def fmt(v, d=1):
@@ -866,6 +961,7 @@ def cmd_eval(args):
         print(f"| {label} | {'**' if mark else ''}{pct[m]:.1f}%{'**' if mark else ''} | {mark} |")
     print("\n※ せいかく(25種均等)・サブスキル(全17種が同じ確率)・食材の並び(均等)をすべての組み合わせで計算した順位。"
           + ("今回の個体は銀タネ前提、比較相手はタネなし。" if ASSUME_SILVER_SEED else ""))
+    print("\n" + score_text(ind) + "\n")
     req, ok = required_status(ind)
     fin_name = final_form(ind)["name"]
     raw_req = json.loads(REQUIRED.read_text(encoding="utf-8")) if REQUIRED.exists() else {}
@@ -916,7 +1012,7 @@ def cmd_update(args):
         fail(f"#{args.id} は見つかりません")
     patch = read_input(args.input)
     base = {k: rec.get(k) for k in ("name", "level", "nature", "subskills", "ingredients", "skill_level",
-                                     "rp", "ribbon", "mint", "evolve_to", "evolution_count", "nickname", "memo")}
+                                     "rp", "ribbon", "mint", "evolve_to", "evolution_count", "role", "nickname", "memo")}
     base.update(patch)
     ind = parse_individual(base)
     rec.update(ind)
@@ -964,6 +1060,19 @@ def cmd_require(args):
     REQUIRED.write_text(json.dumps(raw, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def cmd_score(args):
+    print("| ID | ポケモン | 状態 | 配点 | 点 | 合格点 | 判定 |")
+    print("|---:|---|---|---|---:|---:|---|")
+    for r in load_records():
+        sc = gacha_score(r)
+        if sc is None:
+            print(f"| {r['id']} | {r['name']} | {r['status']} | - | - | - | 採点なし |")
+            continue
+        role = next(k for k, v in ROLE_SPECIALTY.items() if v == sc["role"])
+        line = "-" if sc["ok"] is None else sc["pass_line"]
+        print(f"| {r['id']} | {r['name']} | {r['status']} | {role} | {sc['points']} | {line} | {score_verdict(sc)} |")
+
+
 def cmd_sync(args):
     for rel, src in records_sync.sync().items():
         print(f"{rel}: {src}")
@@ -985,6 +1094,7 @@ def main():
     s.add_argument("--clear", action="store_true")
     s.add_argument("--none", action="store_true", help="必須なしを確認済みとして記録")
     s.set_defaults(f=cmd_require)
+    s = sub.add_parser("score"); s.set_defaults(f=cmd_score)
     s = sub.add_parser("sync"); s.set_defaults(f=cmd_sync)
     args = ap.parse_args()
     if args.cmd != "lookup":
