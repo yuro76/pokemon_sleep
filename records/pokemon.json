@@ -823,7 +823,7 @@
   },
   {
     "id": 26,
-    "status": "キープ",
+    "status": "厳選完了",
     "saved_at": "2026-09-26 23:32",
     "name": "ゲンガー",
     "name_en": "Gengar",
@@ -850,10 +850,12 @@
     "nickname": "",
     "memo": "",
     "snapshot_lv80": {
-      "berry_energy_per_day": 15132.38,
-      "ingredient_total_per_day": 41.08,
+      "berry_energy_per_day": 15018.93,
+      "ingredient_total_per_day": 42.3,
       "skill_per_day": 1.48
-    }
+    },
+    "role": "",
+    "updated_at": "2026-12-26 08:54"
   },
   {
     "id": 27,
