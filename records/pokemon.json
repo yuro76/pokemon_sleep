@@ -1848,7 +1848,7 @@
   },
   {
     "id": 56,
-    "status": "厳選完了",
+    "status": "キープ",
     "saved_at": "2026-12-17 22:41",
     "name": "ミズゴロウ",
     "name_en": "Mudkip",
@@ -1878,7 +1878,9 @@
       "berry_energy_per_day": 12721.36,
       "ingredient_total_per_day": 7.06,
       "skill_per_day": 0.72
-    }
+    },
+    "role": "",
+    "updated_at": "2026-12-26 09:42"
   },
   {
     "id": 57,
