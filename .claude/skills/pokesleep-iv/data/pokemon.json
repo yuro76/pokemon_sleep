@@ -1,6 +1,6 @@
 {
  "source": "https://github.com/nitoyon/pokesleep-tool (MIT License)",
- "updated": "2026-12-13",
+ "updated": "2026-12-28",
  "berry_base_strength": {
   "normal": 28,
   "fire": 27,
@@ -10275,14 +10275,14 @@
    "name_ja": "リオル (ホリデー)",
    "type": "fighting",
    "berry": "クラボのみ",
-   "specialty": "unknown",
-   "specialty_ja": "不明",
-   "skill": "unknown",
-   "skill_ja": "(不明)",
-   "frequency": 0,
-   "ingRate": 0,
-   "skillRate": 0,
-   "carryLimit": 0,
+   "specialty": "Skills",
+   "specialty_ja": "スキル",
+   "skill": "Skillful Help S",
+   "skill_ja": "おてつだいカバーS",
+   "frequency": 2900,
+   "ingRate": 25.8,
+   "skillRate": 4.5,
+   "carryLimit": 18,
    "fp": 5,
    "ancestor": null,
    "evolutionCount": -1,
@@ -10294,13 +10294,13 @@
    "ingredients": [
     [
      {
-      "name": "oil",
+      "name": "nuts",
       "count": 1
      }
     ],
     [
      {
-      "name": "oil",
+      "name": "nuts",
       "count": 2
      },
      {
@@ -10310,12 +10310,12 @@
     ],
     [
      {
-      "name": "oil",
+      "name": "nuts",
       "count": 4
      },
      {
       "name": "potato",
-      "count": 4
+      "count": 3
      },
      {
       "name": "egg",
@@ -13251,14 +13251,14 @@
    "name_ja": "ユキハミ",
    "type": "ice",
    "berry": "チーゴのみ",
-   "specialty": "unknown",
-   "specialty_ja": "不明",
-   "skill": "unknown",
-   "skill_ja": "(不明)",
-   "frequency": 0,
-   "ingRate": 0,
-   "skillRate": 0,
-   "carryLimit": 0,
+   "specialty": "Skills",
+   "specialty_ja": "スキル",
+   "skill": "Energy for Everyone S",
+   "skill_ja": "げんきオールS",
+   "frequency": 5800,
+   "ingRate": 15.4,
+   "skillRate": 4.6,
+   "carryLimit": 8,
    "fp": 5,
    "ancestor": 872,
    "evolutionCount": 0,
@@ -13268,9 +13268,36 @@
    "sleep_type": "うとうと",
    "mythical": false,
    "ingredients": [
-    [],
-    [],
-    []
+    [
+     {
+      "name": "coffee",
+      "count": 1
+     }
+    ],
+    [
+     {
+      "name": "coffee",
+      "count": 2
+     },
+     {
+      "name": "nuts",
+      "count": 3
+     }
+    ],
+    [
+     {
+      "name": "coffee",
+      "count": 4
+     },
+     {
+      "name": "nuts",
+      "count": 5
+     },
+     {
+      "name": "honey",
+      "count": 5
+     }
+    ]
    ]
   },
   {
@@ -13278,14 +13305,14 @@
    "name_ja": "モスノウ",
    "type": "ice",
    "berry": "チーゴのみ",
-   "specialty": "unknown",
-   "specialty_ja": "不明",
-   "skill": "unknown",
-   "skill_ja": "(不明)",
-   "frequency": 0,
-   "ingRate": 0,
-   "skillRate": 0,
-   "carryLimit": 0,
+   "specialty": "Skills",
+   "specialty_ja": "スキル",
+   "skill": "Energy for Everyone S",
+   "skill_ja": "げんきオールS",
+   "frequency": 3100,
+   "ingRate": 17.6,
+   "skillRate": 5.1,
+   "carryLimit": 16,
    "fp": 20,
    "ancestor": 872,
    "evolutionCount": 1,
@@ -13295,9 +13322,36 @@
    "sleep_type": "うとうと",
    "mythical": false,
    "ingredients": [
-    [],
-    [],
-    []
+    [
+     {
+      "name": "coffee",
+      "count": 1
+     }
+    ],
+    [
+     {
+      "name": "coffee",
+      "count": 2
+     },
+     {
+      "name": "nuts",
+      "count": 3
+     }
+    ],
+    [
+     {
+      "name": "coffee",
+      "count": 4
+     },
+     {
+      "name": "nuts",
+      "count": 5
+     },
+     {
+      "name": "honey",
+      "count": 5
+     }
+    ]
    ]
   },
   {
