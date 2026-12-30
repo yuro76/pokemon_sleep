@@ -1919,5 +1919,40 @@
       "ingredient_total_per_day": 35.5,
       "skill_per_day": 0.46
     }
+  },
+  {
+    "id": 58,
+    "status": "キープ",
+    "saved_at": "2026-12-30 12:12",
+    "name": "クワッス",
+    "name_en": "Quaxly",
+    "level": 15,
+    "nature": "しんちょう",
+    "subskills": [
+      "スキルレベルアップM",
+      "おてつだいボーナス",
+      "食材確率アップS",
+      "最大所持数アップS",
+      "スキル確率アップM"
+    ],
+    "ingredients": [
+      "ワカクサ大豆",
+      "ふといながねぎ",
+      "ふといながねぎ"
+    ],
+    "skill_level": 3,
+    "rp": 535,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 3512.91,
+      "ingredient_total_per_day": 17.04,
+      "skill_per_day": 0.98
+    }
   }
 ]
