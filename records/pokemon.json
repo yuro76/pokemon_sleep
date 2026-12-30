@@ -1954,5 +1954,40 @@
       "ingredient_total_per_day": 17.04,
       "skill_per_day": 0.98
     }
+  },
+  {
+    "id": 59,
+    "status": "厳選完了",
+    "saved_at": "2026-12-30 13:24",
+    "name": "ゼニガメ",
+    "name_en": "Squirtle",
+    "level": 14,
+    "nature": "がんばりや",
+    "subskills": [
+      "おてつだいボーナス",
+      "睡眠EXPボーナス",
+      "食材確率アップS",
+      "おてつだいスピードM",
+      "最大所持数アップS"
+    ],
+    "ingredients": [
+      "モーモーミルク",
+      "モーモーミルク",
+      "リラックスカカオ"
+    ],
+    "skill_level": 1,
+    "rp": 535,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "ミルク+カカオ両用(料理用)。ミルク要員AAA・カカオ要員ABBは厳選継続",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 3879.61,
+      "ingredient_total_per_day": 41.34,
+      "skill_per_day": 0.55
+    }
   }
 ]
