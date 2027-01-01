@@ -2024,5 +2024,40 @@
       "ingredient_total_per_day": 65.76,
       "skill_per_day": 2.02
     }
+  },
+  {
+    "id": 61,
+    "status": "キープ",
+    "saved_at": "2027-01-01 15:06",
+    "name": "カヌチャン",
+    "name_en": "Tinkatink",
+    "level": 14,
+    "nature": "わんぱく",
+    "subskills": [
+      "おてつだいスピードM",
+      "スキル確率アップM",
+      "おてつだいボーナス",
+      "スキル確率アップS",
+      "きのみの数S"
+    ],
+    "ingredients": [
+      "あんみんトマト",
+      "リラックスカカオ",
+      "あんみんトマト"
+    ],
+    "skill_level": 1,
+    "rp": 506,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": null,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 13403.39,
+      "ingredient_total_per_day": 8.62,
+      "skill_per_day": 0.56
+    }
   }
 ]
