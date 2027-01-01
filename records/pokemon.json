@@ -2059,5 +2059,40 @@
       "ingredient_total_per_day": 8.62,
       "skill_per_day": 0.56
     }
+  },
+  {
+    "id": 62,
+    "status": "厳選完了",
+    "saved_at": "2027-01-01 15:46",
+    "name": "チコリータ",
+    "name_en": "Chikorita",
+    "level": 16,
+    "nature": "すなお",
+    "subskills": [
+      "きのみの数S",
+      "リサーチEXPボーナス",
+      "最大所持数アップS",
+      "おてつだいボーナス",
+      "最大所持数アップL"
+    ],
+    "ingredients": [
+      "リラックスカカオ",
+      "あまいミツ",
+      "あまいミツ"
+    ],
+    "skill_level": 1,
+    "rp": 654,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 12913.09,
+      "ingredient_total_per_day": 12.45,
+      "skill_per_day": 0.92
+    }
   }
 ]
