@@ -2310,7 +2310,7 @@
   },
   {
     "id": 69,
-    "status": "厳選完了",
+    "status": "キープ",
     "saved_at": "2027-01-02 07:52",
     "name": "エレズン",
     "name_en": "Toxel",
@@ -2341,6 +2341,7 @@
       "berry_energy_per_day": 4283.71,
       "ingredient_total_per_day": 13.75,
       "skill_per_day": 1.4
-    }
+    },
+    "updated_at": "2027-01-02 07:53"
   }
 ]
