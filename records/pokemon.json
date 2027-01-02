@@ -2307,5 +2307,40 @@
       "ingredient_total_per_day": 19.27,
       "skill_per_day": 1.57
     }
+  },
+  {
+    "id": 69,
+    "status": "厳選完了",
+    "saved_at": "2027-01-02 07:52",
+    "name": "エレズン",
+    "name_en": "Toxel",
+    "level": 15,
+    "nature": "ゆうかん",
+    "subskills": [
+      "スキル確率アップS",
+      "食材確率アップS",
+      "おてつだいスピードS",
+      "おてつだいボーナス",
+      "リサーチEXPボーナス"
+    ],
+    "ingredients": [
+      "モーモーミルク",
+      "とくせんリンゴ",
+      "モーモーミルク"
+    ],
+    "skill_level": 1,
+    "rp": 396,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "ストリンダー (ハイ)",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 4283.71,
+      "ingredient_total_per_day": 13.75,
+      "skill_per_day": 1.4
+    }
   }
 ]
