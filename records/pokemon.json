@@ -1205,7 +1205,7 @@
     "saved_at": "2026-09-26 23:42",
     "name": "ジジーロン",
     "name_en": "Drampa",
-    "level": 33,
+    "level": 34,
     "nature": "ゆうかん",
     "subskills": [
       "スキル確率アップM",
@@ -1220,7 +1220,7 @@
       "ワカクサ大豆"
     ],
     "skill_level": 1,
-    "rp": 1571,
+    "rp": 1591,
     "ribbon": 1,
     "mint": false,
     "evolve_to": "",
@@ -1231,7 +1231,9 @@
       "berry_energy_per_day": 4809.97,
       "ingredient_total_per_day": 52.08,
       "skill_per_day": 2.09
-    }
+    },
+    "role": "",
+    "updated_at": "2027-01-02 08:13"
   },
   {
     "id": 38,
