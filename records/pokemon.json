@@ -2237,5 +2237,40 @@
       "ingredient_total_per_day": 5.08,
       "skill_per_day": 0.57
     }
+  },
+  {
+    "id": 67,
+    "status": "キープ",
+    "saved_at": "2027-01-02 07:46",
+    "name": "デデンネ",
+    "name_en": "Dedenne",
+    "level": 21,
+    "nature": "わんぱく",
+    "subskills": [
+      "おてつだいボーナス",
+      "おてつだいスピードS",
+      "スキルレベルアップS",
+      "最大所持数アップM",
+      "食材確率アップS"
+    ],
+    "ingredients": [
+      "とくせんリンゴ",
+      "とくせんリンゴ",
+      "ワカクサコーン"
+    ],
+    "skill_level": 1,
+    "rp": 912,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 7201.86,
+      "ingredient_total_per_day": 16.26,
+      "skill_per_day": 2.24
+    }
   }
 ]
