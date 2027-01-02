@@ -2094,5 +2094,40 @@
       "ingredient_total_per_day": 12.45,
       "skill_per_day": 0.92
     }
+  },
+  {
+    "id": 63,
+    "status": "キープ",
+    "saved_at": "2027-01-02 07:29",
+    "name": "ミュウツー",
+    "name_en": "Mewtwo",
+    "level": 27,
+    "nature": "まじめ",
+    "subskills": [
+      "睡眠EXPボーナス",
+      "スキルレベルアップS",
+      "最大所持数アップL",
+      "おてつだいスピードS",
+      "スキル確率アップS"
+    ],
+    "ingredients": [
+      "ワカクサ大豆",
+      "ワカクサコーン",
+      "ワカクサコーン"
+    ],
+    "skill_level": 2,
+    "rp": 1623,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 7974.76,
+      "ingredient_total_per_day": 16.6,
+      "skill_per_day": 2.01
+    }
   }
 ]
