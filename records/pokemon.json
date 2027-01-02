@@ -2202,5 +2202,40 @@
       "ingredient_total_per_day": 35.47,
       "skill_per_day": 2.11
     }
+  },
+  {
+    "id": 66,
+    "status": "キープ",
+    "saved_at": "2027-01-02 07:43",
+    "name": "ポッチャマ",
+    "name_en": "Piplup",
+    "level": 13,
+    "nature": "ようき",
+    "subskills": [
+      "きのみの数S",
+      "食材確率アップM",
+      "スキルレベルアップM",
+      "おてつだいスピードM",
+      "リサーチEXPボーナス"
+    ],
+    "ingredients": [
+      "とくせんエッグ",
+      "ふといながねぎ",
+      "ふといながねぎ"
+    ],
+    "skill_level": 1,
+    "rp": 612,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 14840.99,
+      "ingredient_total_per_day": 5.08,
+      "skill_per_day": 0.57
+    }
   }
 ]
