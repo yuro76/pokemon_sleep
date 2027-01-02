@@ -2272,5 +2272,40 @@
       "ingredient_total_per_day": 16.26,
       "skill_per_day": 2.24
     }
+  },
+  {
+    "id": 68,
+    "status": "キープ",
+    "saved_at": "2027-01-02 07:46",
+    "name": "パンプジン (ギガだましゅ)",
+    "name_en": "Gourgeist (Jumbo)",
+    "level": 30,
+    "nature": "のうてんき",
+    "subskills": [
+      "リサーチEXPボーナス",
+      "最大所持数アップM",
+      "きのみの数S",
+      "おてつだいボーナス",
+      "スキル確率アップM"
+    ],
+    "ingredients": [
+      "ずっしりカボチャ",
+      "ずっしりカボチャ",
+      "ずっしりカボチャ"
+    ],
+    "skill_level": 2,
+    "rp": 1744,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 1,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 10115.78,
+      "ingredient_total_per_day": 19.27,
+      "skill_per_day": 1.57
+    }
   }
 ]
