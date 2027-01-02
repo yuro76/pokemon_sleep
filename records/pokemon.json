@@ -1912,13 +1912,15 @@
     "mint": false,
     "evolve_to": "",
     "evolution_count": 0,
-    "nickname": "キープ",
+    "nickname": "",
     "memo": "2026-11-08 トープ洞窟で出会った。トープ洞窟のきのみ一致ジンジャー要員(ABB)",
     "snapshot_lv80": {
       "berry_energy_per_day": 5261.66,
       "ingredient_total_per_day": 35.5,
       "skill_per_day": 0.46
-    }
+    },
+    "role": "",
+    "updated_at": "2027-01-02 07:36"
   },
   {
     "id": 58,
@@ -1982,13 +1984,14 @@
     "evolve_to": "",
     "evolution_count": 0,
     "role": "",
-    "nickname": "キープ",
+    "nickname": "",
     "memo": "ミルク+カカオ両用(料理用)。ミルク要員AAA・カカオ要員ABBは厳選継続",
     "snapshot_lv80": {
       "berry_energy_per_day": 3879.61,
       "ingredient_total_per_day": 41.34,
       "skill_per_day": 0.55
-    }
+    },
+    "updated_at": "2027-01-02 07:36"
   },
   {
     "id": 60,
