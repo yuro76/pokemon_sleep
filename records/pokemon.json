@@ -2132,5 +2132,40 @@
       "ingredient_total_per_day": 16.6,
       "skill_per_day": 2.01
     }
+  },
+  {
+    "id": 64,
+    "status": "キープ",
+    "saved_at": "2027-01-02 07:37",
+    "name": "ネイティオ",
+    "name_en": "Xatu",
+    "level": 42,
+    "nature": "まじめ",
+    "subskills": [
+      "きのみの数S",
+      "食材確率アップS",
+      "おてつだいスピードS",
+      "おてつだいスピードM",
+      "スキル確率アップM"
+    ],
+    "ingredients": [
+      "とくせんエッグ",
+      "リラックスカカオ",
+      "とくせんリンゴ"
+    ],
+    "skill_level": 2,
+    "rp": 2082,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 1,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 22360.18,
+      "ingredient_total_per_day": 29.63,
+      "skill_per_day": 1.44
+    }
   }
 ]
