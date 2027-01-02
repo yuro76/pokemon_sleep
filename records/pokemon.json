@@ -2345,5 +2345,40 @@
       "skill_per_day": 1.4
     },
     "updated_at": "2027-01-02 07:53"
+  },
+  {
+    "id": 70,
+    "status": "キープ",
+    "saved_at": "2027-01-02 08:13",
+    "name": "ジジーロン",
+    "name_en": "Drampa",
+    "level": 23,
+    "nature": "おだやか",
+    "subskills": [
+      "最大所持数アップS",
+      "ゆめのかけらボーナス",
+      "スキルレベルアップS",
+      "おてつだいボーナス",
+      "おてつだいスピードS"
+    ],
+    "ingredients": [
+      "ワカクサ大豆",
+      "つやつやアボカド",
+      "つやつやアボカド"
+    ],
+    "skill_level": 1,
+    "rp": 854,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 0,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 5848.2,
+      "ingredient_total_per_day": 29.7,
+      "skill_per_day": 1.71
+    }
   }
 ]
