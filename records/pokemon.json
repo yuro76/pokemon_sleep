@@ -2167,5 +2167,40 @@
       "ingredient_total_per_day": 29.63,
       "skill_per_day": 1.44
     }
+  },
+  {
+    "id": 65,
+    "status": "キープ",
+    "saved_at": "2027-01-02 07:43",
+    "name": "フライゴン",
+    "name_en": "Flygon",
+    "level": 34,
+    "nature": "てれや",
+    "subskills": [
+      "リサーチEXPボーナス",
+      "おてつだいスピードS",
+      "スキルレベルアップS",
+      "スキル確率アップM",
+      "最大所持数アップS"
+    ],
+    "ingredients": [
+      "つやつやアボカド",
+      "つやつやアボカド",
+      "つやつやアボカド"
+    ],
+    "skill_level": 3,
+    "rp": 1996,
+    "ribbon": 0,
+    "mint": false,
+    "evolve_to": "",
+    "evolution_count": 2,
+    "role": "",
+    "nickname": "キープ",
+    "memo": "",
+    "snapshot_lv80": {
+      "berry_energy_per_day": 7464.79,
+      "ingredient_total_per_day": 35.47,
+      "skill_per_day": 2.11
+    }
   }
 ]
